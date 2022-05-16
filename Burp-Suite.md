@@ -1,1 +1,44 @@
-Burp Suite
+# Table of contents
+
+- [Burp Suite](#burp-suite)
+  - [Crawling](#crawling)
+  - [Command line](#command-line)
+
+***
+## Burp Suite
+### Crawling
+To crawl with Burp Suite, I do as follow:
+
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/burp_one.png">
+</p>
+
+Select "Crawl":
+
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/burp_two.png">
+</p>
+
+"Select from library", personnaly I often use those two:
+
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/burp_three.png">
+</p>
+
+Then I increase the "Maximum concurrent requests":
+
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/burp_four.png">
+</p>
+
+Let the crawler do is work, and when finish, go to "Target". Select **All** requests in the "Contents" tab. And finaly "Save selected items".
+
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/burp_five.png">
+</p>
+
+### Command line
+
+`python3 crawlmap.py -u "https://127.0.0.1:8084/" --burp dvwa.burp`
+
+IMG TODO
