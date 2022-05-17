@@ -32,3 +32,5 @@ Writing to file
 <p align="center">
 	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/only_gospider_out.png">
 </p>
+
+Next go look at : [Markdown to mindmap](https://github.com/Liodeus/Crawlmap/wiki/Markdown-to-mindmap)
