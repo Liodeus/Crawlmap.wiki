@@ -49,4 +49,8 @@ python3 crawlmap.py -u "https://127.0.0.1:8084/" --zaproxy dvwa.zaproxy
 Writing to file
 ```
 
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/only_zaproxy_out.png">
+</p>
+
 Next go look at : [Markdown to mindmap](https://github.com/Liodeus/Crawlmap/wiki/Markdown-to-mindmap)
