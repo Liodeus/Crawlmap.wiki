@@ -1,10 +1,16 @@
 # Table of contents
 
+- [Combine logs](#combine-logs)
 - [Out flag](#out-flag)
 - [Nofiles flag](#nofiles-flag)
 - [Exclude flag](#exclude-flag)
 
 ***
+### Combine logs
+You can **combine** multiple log sources, to create one mindmap.
+
+`python3 crawlmap.py -u "http://127.0.0.1:8084/" --burp dvwa.burp --gospider dvwa.gospider --zaproxy dvwa.zaproxy`
+
 ### Out flag
 This flag let you choose the name of the output file.
 
