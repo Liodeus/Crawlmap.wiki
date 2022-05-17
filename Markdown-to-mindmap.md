@@ -8,7 +8,6 @@
 
 ## Output to mindmap
 ### Markmap
-
 Go to [Markmap](https://markmap.js.org/repl) and paste the ouput from crawlmap:
 
 <p align="center">
@@ -16,7 +15,6 @@ Go to [Markmap](https://markmap.js.org/repl) and paste the ouput from crawlmap:
 </p>
 
 ### MarkMind
-
 Download [MarkMind](https://github.com/MarkMindCkm/Mark-Mind), then import the output from crawlmap:
 
 <p align="center">
