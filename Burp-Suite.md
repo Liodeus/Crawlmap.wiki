@@ -55,5 +55,5 @@ python3 crawlmap.py -u "https://127.0.0.1:8084/" --burp dvwa.burp
 Writing to file
 ```
 <p align="center">
-	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/only_burp.png">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/only_burp_out.png">
 </p>
