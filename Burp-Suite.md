@@ -38,6 +38,22 @@ Let the crawler do is work, and when finish, go to "Target". Select **All** requ
 </p>
 
 ### Command line
-`python3 crawlmap.py -u "https://127.0.0.1:8084/" --burp dvwa.burp`
+```
+python3 crawlmap.py -u "https://127.0.0.1:8084/" --burp dvwa.burp
 
-IMG TODO
+ _____                    _                       
+/  __ \                  | |                      
+| /  \/_ __ __ ___      _| |_ __ ___   __ _ _ __  
+| |   | '__/ _` \ \ /\ / / | '_ ` _ \ / _` | '_ \ 
+| \__/\ | | (_| |\ V  V /| | | | | | | (_| | |_) |
+ \____/_|  \__,_| \_/\_/ |_|_| |_| |_|\__,_| .__/ 
+                                           | |    
+                                           |_|
+                                           	By Liodeus
+	
+[Parsing Burpsuite file]
+Writing to file
+```
+<p align="center">
+	<img src="https://github.com/Liodeus/Crawlmap/blob/main/images_example/only_burp.png">
+</p>
