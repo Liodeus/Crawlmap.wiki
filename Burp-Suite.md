@@ -39,7 +39,7 @@ Let the crawler do is work, and when finish, go to "Target". Select **All** requ
 
 ### Command line
 ```
-crawlmap -u "https://127.0.0.1:8084" --burp dvwa.burp
+crawlmap -u "https://127.0.0.1:8084" --burp dvwa.burp --params
 
  _____                    _                       
 /  __ \                  | |                      
@@ -49,7 +49,7 @@ crawlmap -u "https://127.0.0.1:8084" --burp dvwa.burp
  \____/_|  \__,_| \_/\_/ |_|_| |_| |_|\__,_| .__/ 
                                            | |    
                                            |_|
-                                           	By Liodeus (Version 1.2)
+                                           	By Liodeus (Version 1.3)
 	
 [Parsing Burpsuite file]
 Writing to file
