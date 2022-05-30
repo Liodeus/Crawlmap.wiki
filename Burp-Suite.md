@@ -39,7 +39,7 @@ Let the crawler do is work, and when finish, go to "Target". Select **All** requ
 
 ### Command line
 ```
-crawlmap -u "https://127.0.0.1:8084" --burp dvwa.burp --params
+crawlmap -u "http://127.0.0.1:8084" --burp dvwa.burp --params
 
  _____                    _                       
 /  __ \                  | |                      
